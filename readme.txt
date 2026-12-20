@@ -9,8 +9,9 @@ RESEARCH PAPER TITLE
 GROUP MEMBERS AND TASK ASSIGNMENTS
 1. John Michael C. Litana (GitHub: zecynon7) - Repository setup, Git workflow coordination, and documentation.
 2. Ericka R. Nucos (Github: EkaIsh) - verifying that the data, figures, and tables are correct
-3. 
-4. 
+3. Princess Ann A. Delos Reyes (prncessann)
+4. Hazel Baniqued
+5. Jiano Freo Magtangob
 
 SUBJECT TEACHER
 GitHub username to invite: madzamador
