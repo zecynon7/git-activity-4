@@ -12,7 +12,7 @@ GROUP MEMBERS AND TASK ASSIGNMENTS
 3. Princess Ann A. Delos Reyes (prncessann)
 4. Hazel Baniqued
 5. Jiano Freo Magtangob
-6. Clark Jerzon Herrera
+6. Clark Jerzon Herrera - Writing the Chapter 1 introduction
 
 SUBJECT TEACHER
 GitHub username to invite: madzamador
